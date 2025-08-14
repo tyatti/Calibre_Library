@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">2</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">907ed2b7-85e8-47d7-a035-ebc66b091880</dc:identifier>
+        <dc:title>The Boy Who Did Not Sign : How I Failed Physics at Age 18 and yet became a Scientist at both India's Nuclear and Space Programs by 24.</dc:title>
+        <dc:creator opf:file-as="Ranjan, Ashish" opf:role="aut">Ashish Ranjan</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (8.8.0) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>2023-08-30T00:00:00+00:00</dc:date>
+        <dc:description>Ashwin Taksh is a 23-year-old small-town boy who aspires to work as a scientist at the Indian Space Research Organisation (ISRO) – India's Space Program - which accepts only 0.04% of applicants. In June 2017, he is coming out of a failure in his first attempt to qualify for the highly competitive ISRO entrance exam. When he gets admitted to India's prestigious Nuclear Program instead, he accepts, even though it's not his first choice. He initiates his new job and decides to simultaneously study for the next ISRO exam-quickly learning that this is no ordinary job either. It requires him to complete a one-year stringent training program in Nuclear Science &amp; Engineering at its Academy - learning the most complex and cutting-edge technologies of Nuclear Fission. The further he moves, the more he understands the price of achieving a dream career. When he begins to develop feelings for one of his colleagues, he discovers the politics and groupism of the Academy. He finds himself cornered by the corruption of the system. Ashwin must decide whether he is willing to risk his sanity and achievements - risking his high-end career in the Nuclear program -for the illustrious career he has always dreamed of. This path he chose led him to make choices that pushed his career to the verge of termination What actions and determination brought an academically poor boy into the Nuclear Program of the World's Largest Democracy? What concoction of passion, stubbornness, and ego then brought him to the verge of unemployment - A Rogue Scientist? The Boy Who Did Not Sign, through its inspirational yet twisted tale, gives you the experience of that journey to pursue a goal with an incomprehensible degree of passion.</dc:description>
+        <dc:publisher>Notion Press</dc:publisher>
+        <dc:identifier opf:scheme="MOBI-ASIN">B0CH1BNRY5</dc:identifier>
+        <dc:language>eng</dc:language>
+        <meta name="calibre:timestamp" content="2025-08-14T05:01:50.652182+00:00"/>
+        <meta name="calibre:title_sort" content="Boy Who Did Not Sign : How I Failed Physics at Age 18 and yet became a Scientist at both India's Nuclear and Space Programs by 24., The"/>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="cover.jpg"/>
+    </guide>
+</package>
